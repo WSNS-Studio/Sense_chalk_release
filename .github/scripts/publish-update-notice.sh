@@ -2,7 +2,7 @@
 # Called by .github/workflows/publish-update-notice.yml. Needs gh, curl, jq, sha256sum (all on ubuntu-latest).
 set -euo pipefail
 
-REPO="${GITHUB_REPOSITORY:-Osense/Sense_chalk_release}"
+REPO="${GITHUB_REPOSITORY:-WSNS-Studio/Sense_chalk_release}"
 SITE_URL="https://wsns.studio/products/sense-chalk"
 
 if [ -z "${SUPABASE_SERVICE_ROLE_KEY:-}" ]; then

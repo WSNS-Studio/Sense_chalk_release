@@ -2,8 +2,8 @@ SenseChalk 배포 파일 저장소입니다.
 
 ## 내려받기 (Windows)
 
-- [SenseChalk.zip](https://github.com/Osense/Sense_chalk_release/releases/latest/download/SenseChalk.zip) — 포터블, 항상 최신 버전 (약 87MB, 배경지 28종 포함)
-- [SenseChalkSetup.exe](https://github.com/Osense/Sense_chalk_release/releases/latest/download/SenseChalkSetup.exe) — 설치 버전, 항상 최신 버전 (약 94MB)
+- [SenseChalk.zip](https://github.com/WSNS-Studio/Sense_chalk_release/releases/latest/download/SenseChalk.zip) — 포터블, 항상 최신 버전 (약 87MB, 배경지 28종 포함)
+- [SenseChalkSetup.exe](https://github.com/WSNS-Studio/Sense_chalk_release/releases/latest/download/SenseChalkSetup.exe) — 설치 버전, 항상 최신 버전 (약 94MB)
 - 압축을 풀고 `SenseChalk.exe`를 실행하세요. 설치는 필요 없어요.
 - 제품 소개 · 라이선스: https://wsns.studio/products/sense-chalk
 
